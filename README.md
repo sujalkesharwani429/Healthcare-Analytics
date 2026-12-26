@@ -102,38 +102,68 @@ Developed SQL queries and analytical views to investigate:
 
 The final Power BI report contains four analytical pages:
 
-1. Patient Demographics
 
-- Total patient overview.
-- Gender distribution.
-- Age group distribution.
-- Patient demographic breakdown.
 
-2. Encounter Utilization
+An end-to-end healthcare data analytics project focused on understanding patient demographics, healthcare encounter utilization, clinical conditions and observations, medication patterns, and healthcare costs.
 
-- Total healthcare encounters.
-- Unique patient analysis.
-- Average encounters per patient.
-- Yearly encounter trends.
-- Encounter class distribution.
-- Age group and gender-based analysis.
+The project uses **Python** for exploratory data analysis and data cleaning, **SQL Server** for data loading, validation, modelling and analytical queries, and **Power BI** for interactive dashboards.
 
-3. Conditions & Clinical Insights
+## Dashboard Preview
 
-- Most common medical conditions.
-- Frequently prescribed medications.
-- Common clinical observations.
-- Patient and clinical record analysis.
+The dashboard is organized into four analytical pages.
 
-4. Healthcare Cost Analysis
+### 1. Patient Demographics
 
-- Total claim cost.
-- Total payer coverage.
-- Payer coverage percentage.
-- Claim cost by encounter class.
-- Payer coverage comparison.
-- Detailed cost breakdown.
+![Patient Demographics Dashboard](images/dashboard_page_1.png)
 
+Highlights:
+- Total patients: **12,352**
+- Female patients: **6,253 (51%)**
+- Male patients: **6,099 (49%)**
+- Adult patients: **6,124**
+- Senior citizens: **4,140**
+- Children: **2,088**
+
+### 2. Encounter Utilization
+
+![Encounter Utilization Dashboard](images/dashboard_page_2.png)
+
+Highlights:
+- Total encounters: **321,528**
+- Unique patients: **approximately 12K**
+- Average encounters (as displayed): **26.79K**
+- Highest year encounters (as displayed): **25,900**
+- Encounter class distribution and yearly encounter trend.
+
+### 3. Condition & Clinical Insights
+
+![Condition and Clinical Insights Dashboard](images/dashboard_page_3.png)
+
+Highlights:
+- Top condition count (as displayed): **862**
+- Top medication count (as displayed): **2K**
+- Top observation count (as displayed): **23K**
+- Top medical conditions and observations.
+- Patient counts by observation.
+
+### 4. Healthcare Cost Analysis
+
+![Healthcare Cost Analysis Dashboard](images/dashboard_page_4.png)
+
+Highlights:
+- Total claim cost: **41.38M**
+- Total payer coverage: **20.47M**
+- Payer coverage percentage: **49.46%**
+- Claim cost and payer coverage by encounter class.
+
+## Project Objectives
+
+- Explore patient demographics and age-group distribution.
+- Understand healthcare encounter volume and encounter-class utilization.
+- Review medical conditions, medications, and clinical observations.
+- Analyze claim costs and payer coverage across encounter classes.
+- Present key findings through Power BI dashboards.
+- 
 📁 Repository Structure
 
 Healthcare-Analytics/
