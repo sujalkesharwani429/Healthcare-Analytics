@@ -112,49 +112,69 @@ The project uses **Python** for exploratory data analysis and data cleaning, **S
 
 The dashboard is organized into four analytical pages.
 
-### 1. Patient Demographics
+1. Patient Demographics
 
-![Patient Demographics Dashboard](images/dashboard_page_1.png)
+Analyzes patient distribution across gender and age groups.
 
-Highlights:
-- Total patients: **12,352**
-- Female patients: **6,253 (51%)**
-- Male patients: **6,099 (49%)**
-- Adult patients: **6,124**
-- Senior citizens: **4,140**
-- Children: **2,088**
+Key Insights:
 
-### 2. Encounter Utilization
+Total Patients: 12,352
 
-![Encounter Utilization Dashboard](images/dashboard_page_2.png)
+Female Patients: 6,253
 
-Highlights:
-- Total encounters: **321,528**
-- Unique patients: **approximately 12K**
-- Average encounters (as displayed): **26.79K**
-- Highest year encounters (as displayed): **25,900**
-- Encounter class distribution and yearly encounter trend.
+Male Patients: 6,099
 
-### 3. Condition & Clinical Insights
+Adult patients represent the largest age group.
 
-![Condition and Clinical Insights Dashboard](images/dashboard_page_3.png)
 
-Highlights:
-- Top condition count (as displayed): **862**
-- Top medication count (as displayed): **2K**
-- Top observation count (as displayed): **23K**
-- Top medical conditions and observations.
-- Patient counts by observation.
 
-### 4. Healthcare Cost Analysis
+2. Encounter Utilization
 
-![Healthcare Cost Analysis Dashboard](images/dashboard_page_4.png)
+Analyzes healthcare service utilization across encounter classes, genders, age groups, and years.
 
-Highlights:
-- Total claim cost: **41.38M**
-- Total payer coverage: **20.47M**
-- Payer coverage percentage: **49.46%**
-- Claim cost and payer coverage by encounter class.
+Key Insights:
+
+Total Encounters: 321,528
+
+Wellness encounters represent the largest encounter category.
+
+Encounter trends are analyzed across multiple years.
+
+Patient utilization is compared across age groups and genders.
+
+
+
+3. Conditions & Clinical Insights
+
+Explores common medical conditions, medication patterns, and clinical observations.
+
+Key Insights:
+
+Identifies the most frequently recorded medical conditions.
+
+Highlights commonly prescribed medications.
+
+Analyzes frequently recorded clinical observations.
+
+Provides patient-level observation summaries.
+
+
+
+4. Healthcare Cost Analysis
+
+Analyzes claim costs and payer coverage across different healthcare encounter classes.
+
+Key Insights:
+
+Total Claim Cost: 41.38M
+
+Total Payer Coverage: 20.47M
+
+Overall Payer Coverage: 49.46%
+
+Compares claim costs and payer coverage across encounter classes.
+
+
 
 ## Project Objectives
 
