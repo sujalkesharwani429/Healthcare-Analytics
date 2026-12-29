@@ -1,211 +1,134 @@
+<div align="center">
 
-🏥 Healthcare Data Analytics
-End-to-End Healthcare Analytics | Python · SQL Server · Power BI
-Turning synthetic healthcare records into structured, validated, and actionable insights.
-� � � �
+# 🏥 Healthcare Data Analytics
 
-📌 Project Overview
-This project is an end-to-end healthcare data analytics solution built around five interconnected synthetic healthcare datasets: Patients, Encounters, Conditions, Medications, and Observations.
-The workflow begins with exploratory data analysis (EDA) and data cleaning in Python, moves into relational database development and data-quality validation in Microsoft SQL Server, and concludes with analytical SQL views and a four-page Power BI dashboard.
-The goal is to understand patient demographics, healthcare utilization, recorded clinical conditions, medication patterns, clinical observations, and encounter-related costs.
-Data privacy: The project uses synthetic healthcare data. It does not contain real patient medical records. Findings describe this dataset only and should not be interpreted as population-level or clinical conclusions.
-📊 Dashboard at a Glance
-The Power BI report is presented across four pages. Select any preview to view the full-size image.
-1. Patient Demographics
-�
-What it covers
-Total patient count and gender distribution.
-Patient distribution across adult, senior-citizen, and children age groups.
-Age-group share and summary.
-2. Encounter Utilization
-�
-What it covers
-Encounter volume and utilization patterns.
-Encounter-class distribution.
-Comparison across demographic groups and time periods.
-3. Conditions & Clinical Insights
-�
-What it covers
-Frequently recorded medical conditions.
-Medication-related patterns.
-Clinical observation summaries.
-4. Healthcare Cost Analysis
-�
-What it covers
-Total claim cost and payer coverage.
-Cost and coverage comparisons across encounter classes.
-Healthcare cost distribution and related KPIs.
-🔎 Key Dataset Findings
-The following figures are reported in the project's SQL Analysis & Business Insights report and dashboard materials.
-Metric
-Reported result
-Patients
-12,352
-Encounters
-321,528
-Female patients
-6,253
-Male patients
-6,099
-Wellness share of encounters
-48.59%
-Senior-citizen share in the age-group encounter analysis
-63.18%
-Most frequently recorded condition by distinct patients
-Suspected COVID-19 — 9,106 patients
-Wellness encounter-class claim cost
-20,177,246.04
-Aggregate payer coverage
-Approximately 49.46%
-These values are dataset-specific. See the linked reports for scope, validation notes, and interpretation.
-🧰 Tools & Technologies
-Tool
-How it is used
-Python
-Exploratory analysis and data cleaning
-Pandas
-Data manipulation and preprocessing
-Jupyter Notebook
-Interactive analysis
-Microsoft SQL Server
-Relational database and data storage
-SQL
-Schema creation, validation, joins, analysis, and views
-Power BI
-Interactive dashboard and data visualization
-Git & GitHub
-Version control and project documentation
-🗂️ Dataset Overview
-Dataset
-Analytical role
-patients
-Patient demographics and patient-level attributes
-encounters
-Healthcare visits, encounter classes, dates, and costs
-conditions
-Medical conditions associated with patients and encounters
-medications
-Medication and prescription records
-observations
-Clinical observations and measurements
-🔄 Project Workflow
-Synthetic Healthcare Datasets
-           │
-           ▼
-Python — EDA & Data Cleaning
-           │
-           ▼
-SQL Server — Database & Table Design
-           │
-           ▼
-Data Loading & Quality Validation
-           │
-           ▼
-SQL — Analytical Queries & Views
-           │
-           ▼
-Power BI — Four-page Dashboard
-           │
-           ▼
-Healthcare Insights & Reporting
-1. Data exploration and cleaning — Python
-Inspected dataset dimensions, columns, data types, and distributions.
-Investigated missing values, duplicate records, and unusual values.
-Applied justified cleaning and datatype conversions.
-Preserved missing or unusual values when the available evidence did not justify changing them.
-2. Database development — SQL Server
-Initialized the Healthcare_Analytics database.
-Created tables and defined the relational structure.
-Loaded the prepared datasets.
-Modelled relationships between patients, encounters, conditions, medications, and observations.
-3. Data-quality validation — SQL
-Checked row counts, key uniqueness, duplicates, and selected NULL values.
-Reviewed date consistency and selected cost calculations.
-Examined relationships between the healthcare tables.
-Documented unresolved or inconclusive checks rather than presenting them as verified results.
-4. SQL analysis
-Developed analytical queries and reusable SQL views.
-Analyzed patient demographics and encounter utilization.
-Investigated conditions, medications, and observations.
-Examined encounter costs and payer coverage.
-5. Power BI reporting
-Built a four-page report using the project's analytical outputs.
-Organized the report into demographics, encounter utilization, clinical insights, and cost analysis.
-Used KPI cards, charts, and summary tables to communicate the findings.
-🧱 Data Model
-The repository includes an Entity Relationship Diagram (ERD) showing the healthcare data model.
-�
-📚 Project Documentation
-The Documentations folder contains the planning, implementation, and validation material behind the project.
-Document
-Purpose
-Data Cleaning Plan
-Preliminary dataset audit, cleaning principles, and planned actions
-Data Cleaning & Validation Report
-Dataset-wise cleaning decisions and recorded validation outcomes
-SQL Roadmap
-SQL execution plan from data loading to analysis
-SQL Data Quality Audit
-SQL validation checks and recorded results
-SQL Analysis & Business Insights
-Analytical results and key dataset findings
-Power BI Dashboard Blueprint
-Four-page dashboard plan, visuals, and SQL-view mapping
-📁 Repository Structure
+**End-to-end analytics on synthetic healthcare records using Python, SQL Server and Power BI**
+
+![Python](https://img.shields.io/badge/Python-pandas-3776AB?logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+[Dashboards](#-power-bi-dashboards) • [Documents](#-project-documents) • [Setup](#-getting-started) • [Structure](#-repository-structure)
+
+</div>
+
+---
+
+## 📌 Overview
+
+This project turns raw healthcare data into a validated SQL Server database and a four-page Power BI report. It covers patient demographics, encounter utilization, conditions, medications, clinical observations and encounter costs.
+
+> **Note:** The data is synthetic ([Synthea](https://synthea.mitre.org/)) and contains no real patient records.
+
+## 📈 Key Figures
+
+| Metric | Value |
+|---|---|
+| Patients | 12,352 |
+| Encounters | 321,528 |
+| Largest encounter class | Wellness (48.59%) |
+| Total claim cost | 41.38M |
+| Total payer coverage | 20.47M (49.46%) |
+
+## 🔄 Workflow
+
+```mermaid
+flowchart LR
+    A[Raw CSVs] --> B[Python: EDA and cleaning]
+    B --> C[SQL Server: load and validate]
+    C --> D[Analytical views]
+    D --> E[Power BI report]
+```
+
+## 📊 Power BI Dashboards
+
+### 1. Patient Demographics
+Gender and age-group distribution. Adults are the largest group (49.58%).
+
+![Patient Demographics](Power%20BI%20Dashboard/01_Patient_Demographics.png)
+
+### 2. Encounter Utilization
+Visits by encounter class, gender and year.
+
+![Encounter Utilization](Power%20BI%20Dashboard/02_Encounter_Utilization.png)
+
+### 3. Conditions & Clinical Insights
+Recorded conditions and clinical observations.
+
+![Clinical Insights](Power%20BI%20Dashboard/03_Clinical_Insights.png)
+
+### 4. Healthcare Cost Analysis
+Claim cost and payer coverage by encounter class.
+
+![Healthcare Cost Analysis](Power%20BI%20Dashboard/04_Healthcare_Cost_Analysis.png)
+
+## 📑 Project Documents
+
+| Document | What it covers |
+|---|---|
+| [Data Cleaning Plan](Documentations/Healthcare_Data_Cleaning_Plan.pdf) | Preliminary audit and cleaning rules |
+| [Cleaning & Validation Report](Documentations/Healthcare_Data_Cleaning_Validation_Report.docx) | Cleaning decisions and results |
+| [SQL Roadmap](Documentations/Healthcare_SQL_Roadmap.pdf) | Plan from CSV files to reporting |
+| [Data Quality Audit](Documentations/Healthcare_SQL_Data_Quality_Audit_Final.pdf) | Row counts, keys, NULLs and integrity checks |
+| [SQL Analysis & Insights](Documentations/Healthcare_SQL_Analysis_Insights_Report.pdf) | Query results and business insights |
+| [Dashboard Blueprint](Documentations/Healthcare_PowerBI_Dashboard_Blueprint.pdf) | Page-by-page Power BI plan |
+
+### Entity Relationship Diagram
+
+![ERD](Documentations/healthcare_analytics_erd.png)
+
+## 🗄️ SQL Scripts
+
+| Order | Script | Purpose |
+|---|---|---|
+| 1 | [Database Initialization](SQL%20Analysis/01_Database_Initialization.sql) | Create the database |
+| 2 | [Table Schema](SQL%20Analysis/02_Table_Schema.sql) | Create the five tables |
+| 3 | [Data Load](SQL%20Analysis/03_Data_Load.sql) | Bulk insert cleaned CSVs |
+| 4 | [Data Validation](SQL%20Analysis/04_Data_Validation.sql) | Data quality checks |
+| 5 | [Data Modeling](SQL%20Analysis/05_Data_Modeling.sql) | Relationship checks |
+| 6 | [Analytics Queries](SQL%20Analysis/06_Analytics_Queries.sql) | Business analysis |
+| 7 | [Analytics Views](SQL%20Analysis/07_Analytics_Views.sql) | Views for Power BI |
+
+## 🚀 Getting Started
+
+**Requirements:** Python 3 with pandas, Microsoft SQL Server, SSMS and Power BI Desktop.
+
+1. Clone the repository.
+   ```bash
+   git clone https://github.com/sujalkesharwani429/Healthcare-Analytics.git
+   ```
+2. Unzip the files in [`Datasets/`](Datasets).
+3. Run [`Data Cleaning.py`](Python%20Analysis/Data%20Cleaning.py) after setting `DATASET_DIR` to your CSV folder. Cleaned-file exports may need to be uncommented.
+4. Update the CSV paths in `03_Data_Load.sql`.
+5. Run the SQL scripts in order, 1 to 7.
+6. Connect Power BI to the `vw_*` views.
+
+## 📁 Repository Structure
+
+```
 Healthcare-Analytics/
-│
-├── Datasets/
-│   ├── conditions.csv.zip
-│   ├── encounters.csv.zip
-│   ├── medications.csv.zip
-│   ├── observations.csv.zip
-│   └── patients.csv.zip
-│
-├── Documentations/
-│   ├── Healthcare_Data_Cleaning_Plan.pdf
-│   ├── Healthcare_Data_Cleaning_Validation_Report.docx
-│   ├── Healthcare_PowerBI_Dashboard_Blueprint.pdf
-│   ├── Healthcare_SQL_Analysis_Insights_Report.pdf
-│   ├── Healthcare_SQL_Data_Quality_Audit_Final.pdf
-│   ├── Healthcare_SQL_Roadmap.pdf
-│   └── healthcare_analytics_erd.png
-│
-├── Power BI Dashboard/
-│   ├── 01_Patient_Demographics.png
-│   ├── 02_Encounter_Utilization.png
-│   ├── 03_Clinical_Insights.png
-│   └── 04_Healthcare_Cost_Analysis.png
-│
-├── Python Analysis/
-│   ├── Data Cleaning.py
-│   └── File Analysis
-│
-├── SQL Analysis/
-│   ├── 01_Database_Initialization.sql
-│   ├── 02_Table_Schema.sql
-│   ├── 03_Data_Load.sql
-│   ├── 04_Data_Validation.sql
-│   ├── 05_Data_Modeling.sql
-│   ├── 06_Analytics_Queries.sql
-│   └── 07_Analytics_Views.sql
-│
+├── Datasets/              # Zipped CSVs: patients, encounters, conditions,
+│                          # medications, observations
+├── Documentations/        # Reports, plans and ERD
+├── Power BI Dashboard/    # Four dashboard page exports
+├── Python Analysis/       # Data cleaning and exploratory analysis
+├── SQL Analysis/          # Scripts 01–07
 ├── LICENSE
 └── README.md
-💡 Skills Demonstrated
-Technical: Python, Pandas, SQL, Microsoft SQL Server, Power BI, EDA, data cleaning, data validation, relational data modelling, analytical SQL, data visualization, Git, and GitHub.
-Analytical: Data-quality investigation, interpreting healthcare datasets, KPI development, trend analysis, documenting assumptions, and communicating findings.
-🚀 Future Improvements
-Add reproducible instructions for running the Python and SQL workflow.
-Include the Power BI project file if it is available for sharing.
-Add documented refresh and validation steps for dashboard metrics.
-Extend the analysis with additional, clearly validated healthcare KPIs.
-Add automated data-quality checks to the pipeline.
-👨‍💻 Author
+```
+
+## 👨‍💻 Author
+
 Sujal Kesharwani
 Aspiring Data Analyst
-GitHub: @sujalkesharwani429
+GitHub: (@sujalkesharwani429)
 Project: Healthcare Analytics
-Linkdin: https://www.linkedin.com/in/sujal-kesharwani21
+Linkdin: (https://www.linkedin.com/in/sujal-kesharwani21)
+
+## 📄 License
+
+Released under the [MIT License](LICENSE)
 
 If you find this project useful or interesting, consider giving the repository a ⭐
 Built as a hands-on data analytics portfolio project.
