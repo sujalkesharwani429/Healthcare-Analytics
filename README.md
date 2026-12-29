@@ -113,7 +113,7 @@ The project uses **Python** for exploratory data analysis and data cleaning, **S
 The dashboard is organized into four analytical pages.
 
 1. Patient Demographics
-   Power_BI_Dashboard/01_Patient_Demographics.png
+   (Power_BI_Dashboard/01_Patient_Demographics.png)
 
 Analyzes patient distribution across gender and age groups.
 
